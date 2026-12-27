@@ -18,7 +18,7 @@ XLOOKUP, INDEX-MATCH, Pivot Tables, Pivot Charts, Data Analysis, Data Visualizat
 
 ## Files
 - `coffeeOrdersProject.xlsx` – Excel workbook containing the dataset, analysis, and dashboard.
-- `images/coffee-sales-dashboard.png` – Dashboard screenshot.
+- `CoffeeSalesDashboard.png` – Dashboard screenshot.
 
 ## Learning Outcome
 Developed practical Excel skills in data preparation, lookup functions, sales analysis, and interactive dashboard creation.
